@@ -1,0 +1,29 @@
+{
+  "name": "plate-verification-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for plate verification system (Vite + React + TS)",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.7.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2",
+    "react-webcam": "^7.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.19",
+    "@vitejs/plugin-react": "^4.0.0",
+    "tailwindcss": "^3.4.13",
+    "postcss": "^8.4.41",
+    "autoprefixer": "^10.4.20",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "@types/node": "^20.14.11"
+  }
+}
